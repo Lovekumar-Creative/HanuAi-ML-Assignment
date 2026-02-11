@@ -58,6 +58,9 @@ The scraper collects (minimum required fields):
 ```bash
 pip install selenium pandas vaderSentiment openpyxl
 
+```
+---
+
 # Task 2: Advanced EDA and Text Mining (Python + NLP)
 
 ## 📌 Overview
