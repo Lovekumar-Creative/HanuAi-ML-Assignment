@@ -121,4 +121,9 @@ Applied **TF-IDF + KMeans clustering (k=8)** to group similar complaint narrativ
 - Tag extraction + clustering makes complaint analysis scalable.
 - Even simple NLP rules provide useful structured outputs.
 
-
+## 🧰 Tech Stack
+ - Python
+ - NumPy
+ - Pandas
+ - Matplotlib
+ - Sklearn
